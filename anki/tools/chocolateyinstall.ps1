@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop'
 $installDir            = "$env:localappdata\Programs\Anki"
-$version               = '26.09.4'
-$checksum              = 'C35E7B90ACF2929A71D70AC755A3DD0685F9FBE1A89D2F9EDABB6FE7C0D91CBA'
+$version               = '26.09.5'
+$checksum              = '488019B65C9E5C49CF7AE93364EF0ADD9D6CABA45510FFF723DE68CBDCCF8A3A'
 $toolsDir              = Split-Path -parent $MyInvocation.MyCommand.Definition
 
 $packageArgs = @{
