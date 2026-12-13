@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference = 'Stop'
 $checksum = ''
-$version  = '14.1.6'
+$version  = '14.1.7'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
